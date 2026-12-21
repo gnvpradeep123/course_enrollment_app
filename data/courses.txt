@@ -1,0 +1,2 @@
+1|web2026|sankar|Morning|60
+2|Digital Electonics|Dr.Ramu|Afternoon|30

@@ -1,0 +1,9 @@
+COURSE ENROLLMENT MANAGEMENT SYSTEM REPORT
+Total students: 3
+Total courses: 2
+Active enrollments: 2
+Cancelled enrollments: 0
+Distinct active students: 2
+COURSE SEAT DETAILS
+1 | web2026 | Seats used: 2 | Free seats: 58
+2 | Digital Electonics | Seats used: 0 | Free seats: 30
