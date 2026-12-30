@@ -13,7 +13,7 @@ Students can register, view available courses, enroll in courses, cancel enrollm
 - **Programming Language:** Java
 - **Java Version:** Java 21
 - **Application Type:** Console-Based Standalone Application
-- **IDE:** Eclipse / IntelliJ IDEA / VS Code
+- **IDE:**  IntelliJ IDEA / VS Code
 - **Build Tool:** Not Applicable
 - **Data Storage:** Text Files
 
